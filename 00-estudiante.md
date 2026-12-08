@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:**Vogel Martina 
+- **Tecnicatura:**Comercio Exterior
+- **Cohorte / turno:** mañana 
+- **Fecha:** 08-12-26
