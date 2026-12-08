@@ -1,5 +1,5 @@
 # Síntesis (NotebookLM)
-
+https://1drv.ms/w/c/10d6e746873e6153/IQArn1kAJGC2TrSSfYgNDTMEAQDU9IluwW2gQk4nAqqH7mY?e=dcTwIX
 **Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
 
 ## Qué tenés que hacer
